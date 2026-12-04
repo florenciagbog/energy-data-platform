@@ -1,5 +1,7 @@
 # Energy Data Platform
 
+> **Status: Work in progress.** Currently working on Phase 4 (Data Ingestion). Last updated: December 2026.
+
 ## Overview
 
 This project builds a cloud-native data platform that automatically ingests daily electricity generation data from the U.S. Energy Information Administration (EIA) API, transforms it into analytics-ready datasets, and serves business insights through Streamlit and Power BI.
@@ -21,12 +23,14 @@ The Analytics team requires a centralized and automated source of electricity ge
 
 ## Project Status
 
-- Phase 1 – Business Analysis
-- Phase 2 – Source System Analysis
-- Phase 3 – Cloud Foundation
-- Phase 4 – Data Ingestion
-- Phase 5 – Data Transformation
-- Phase 6 – Automation
-- Phase 7 – Data Quality
-- Phase 8 – Data Consumption
-- Phase 9 – Production Readiness
+| Phase | Description | Status |
+|---|---|---|
+| 1 | Business Analysis | Done |
+| 2 | Source System Analysis | Done |
+| 3 | Cloud Foundation | Done |
+| 4 | Data Ingestion | In progress |
+| 5 | Data Transformation | Planned |
+| 6 | Automation | Planned |
+| 7 | Data Quality | Planned |
+| 8 | Data Consumption | Planned |
+| 9 | Production Readiness | Planned |
